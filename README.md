@@ -1,7 +1,7 @@
 <h2 align="center"> Go with Your Gut: Scaling Confidence for Autoregressive Image Generation</h2>
 <div align="center">
 
-_**[Harold Haodong Chen](https://haroldchen19.github.io/)<sup>1,2*</sup>, [Xianfeng Wu](https://github.com/XianfengWu01)<sup>3*</sup>, [Wen-Jie Shu](https://scholar.google.com/citations?user=bM_lvLAAAAAJ&hl=en)<sup>2</sup>, [Rongjin Guo](https://scholar.google.com/citations?user=kd5fk8EAAAAJ&hl=en)<sup>4</sup>, [Disen Lan](https://landisen.github.io/)<sup>5</sup>, [Harry Yang](https://leehomyc.github.io/)<sup>2</sup>, [Ying-Cong Chen](https://www.yingcong.me/)<sup>1,2†</sup>**_
+_**[Harold H. Chen](https://haroldchen19.github.io/)<sup>1,2*</sup>, [Xianfeng Wu](https://github.com/XianfengWu01)<sup>3*</sup>, [Wen-Jie Shu](https://scholar.google.com/citations?user=bM_lvLAAAAAJ&hl=en)<sup>2</sup>, [Rongjin Guo](https://scholar.google.com/citations?user=kd5fk8EAAAAJ&hl=en)<sup>4</sup>, [Disen Lan](https://landisen.github.io/)<sup>5</sup>, [Harry Yang](https://leehomyc.github.io/)<sup>2</sup>, [Ying-Cong Chen](https://www.yingcong.me/)<sup>1,2†</sup>**_
 <br><br>
 <sup>*</sup>Equal Contribution; <sup>†</sup>Corresponding Author
 <br>
@@ -9,7 +9,7 @@ _**[Harold Haodong Chen](https://haroldchen19.github.io/)<sup>1,2*</sup>, [Xianf
 
 <h5 align="center"> If you like our project, please give us a star ⭐ on GitHub for latest update.  </h2>
 
- <a href='https://arxiv.org/abs/2505.13437'><img src='https://img.shields.io/badge/arXiv-2505.13437-b31b1b.svg'></a>
+ <a href='https://arxiv.org/abs/2509.26376'><img src='https://img.shields.io/badge/arXiv-2509.26376-b31b1b.svg'></a>
 <br>
 
 </div>
@@ -83,12 +83,12 @@ PYTHONPATH=. python AR_GRPO/sample_entropy.py --ckpt-path ${AR-GRPO_CKPT} --t5-p
 ```
 
 ## 📝 Citation
-Please consider citing our paper if our code are useful:
+Please consider citing our paper if our code is useful:
 ```bib
 @article{chen2025go,
   title={Go with Your Gut: Scaling Confidence for Autoregressive Image Generation},
   author={Chen, Harold Haodong and Wu, Xianfeng and Shu, Wen-Jie and Guo, Rongjin and Lan, Disen and Yang, Harry and Chen, Ying-Cong},
-  journal={arXiv preprint arXiv:25xx.xxxxx},
+  journal={arXiv preprint arXiv:2509.26376},
   year={2025}
 }
 ```

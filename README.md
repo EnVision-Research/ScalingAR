@@ -1,4 +1,4 @@
-<h2 align="center"> Go with Your Gut: Scaling Confidence for Autoregressive Image Generation</h2>
+<h2 align="center"> [ICML'26] Go with Your Gut: Scaling Confidence for Autoregressive Image Generation</h2>
 <div align="center">
 
 _**[Harold H. Chen](https://haroldchen19.github.io/)<sup>1,2*</sup>, [Xianfeng Wu](https://github.com/XianfengWu01)<sup>3*</sup>, [Wen-Jie Shu](https://scholar.google.com/citations?user=bM_lvLAAAAAJ&hl=en)<sup>2</sup>, [Rongjin Guo](https://scholar.google.com/citations?user=kd5fk8EAAAAJ&hl=en)<sup>4</sup>, [Disen Lan](https://landisen.github.io/)<sup>5</sup>, [Harry Yang](https://leehomyc.github.io/)<sup>2</sup>, [Ying-Cong Chen](https://www.yingcong.me/)<sup>1,2†</sup>**_
